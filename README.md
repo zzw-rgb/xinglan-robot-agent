@@ -82,3 +82,7 @@ python -m venv .venv
 - `QwenDive/` 是 [QwenDive（千跃）](https://github.com/SSS-Sunshine/QwenDive) 的源码副本，MIT 许可，RUA 用它的语音识别和打断规则。
 - FR3 模型来自 Franka Robotics 的 franka_description，Apache 2.0，见 `assets/FRANKA-LICENSE`。
 - 星澜的形象、动画和声音由 AI 生成。
+
+## 许可
+
+本项目自己的代码采用 [MIT 许可证](LICENSE)。第三方部分按各自的许可：`QwenDive/` 见 `QwenDive/LICENSE`（MIT，版权归 SSS-Sunshine），FR3 模型见 `assets/FRANKA-LICENSE`（Apache 2.0）。界面用到的 PyQt5 为 GPL v3，打包分发程序时要遵守它的条款。
