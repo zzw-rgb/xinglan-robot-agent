@@ -1,0 +1,41 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets & local environment overrides
+.env
+.env.local
+*.key
+*.crt
+*.pem
+certs/
+
+# Large ONNX edge model weights (download via `python scripts/download_models.py`)
+client/models/*.onnx
+client/models/*.tar.bz2
+client/models/sense-voice-int8/
+models/
+
+# Local user runtime data (memory DB, thumbnails, personal voiceprint)
+*.db
+*.sqlite
+*.sqlite3
+*.npy
+logs/
+*.log
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

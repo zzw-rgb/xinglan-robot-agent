@@ -1,0 +1,30 @@
+# 第三方运行环境和模型，体积大，按 README 里的说明另外准备
+/XinglanEngine/
+/QwenEdge/
+/RuaMic/
+/QwenDive/client/models/
+*.onnx
+*.exe
+
+# 现场录像、真实相机存档、视频原片
+/recordings/
+/verification/
+/即梦素材/
+*.mp4
+*.rua.old
+
+# 密码、令牌和本机状态
+.env
+*.key
+*.pem
+access.json
+camera_pose.json
+/attempts
+/table_records/
+
+__pycache__/
+*.pyc
+.venv/
+*.log
+/build/
+/dist/
